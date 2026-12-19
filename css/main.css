@@ -1,0 +1,10 @@
+img {
+    display: block;
+    width: 300px;
+    margin: 0 auto;
+    background: red;
+}
+
+h1 {
+    color: blue;
+}
